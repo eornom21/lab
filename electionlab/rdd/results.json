@@ -1,11 +1,11 @@
 {
- "run_at": "2026-12-16T09:01:49.045130+00:00",
- "run_at_pt": "1:01 AM PT",
+ "run_at": "2026-12-16T13:03:36.791104+00:00",
+ "run_at_pt": "5:03 AM PT",
  "sample": false,
  "feed": {
   "races": 436,
   "fetched": 436,
-  "rain_asof": "2026-12-16T09:01:49.045130+00:00"
+  "rain_asof": "2026-12-16T13:03:36.791104+00:00"
  },
  "hypotheses": [
   {
@@ -14,35 +14,35 @@
    "claim": "Gomez, Hansford & Krause (2007, Journal of Politics) found that each inch of Election-Day rain cut turnout by just under one percentage point in presidential years; at midterm turnout that is roughly two percent fewer votes than expected.",
    "design": "Counties at least half counted. The county's votes vs. expectation (Decision Desk HQ's live estimate of its final vote against its pre-election expectation, in percent) regressed on today's precipitation, with state fixed effects; standard errors clustered by state, p-values on t with states minus one degrees of freedom.",
    "n": 3043,
-   "r2": 0.03731807854452174,
+   "r2": 0.03723982477675314,
    "clusters": 45,
    "table": [
     {
      "term": "rain (per cm)",
-     "est": -3.277446887968148,
-     "se": 3.2891899377010976,
-     "t": -0.9964298049199443,
-     "p": 0.32448984477911624,
+     "est": -0.27362946562136814,
+     "se": 3.8117192208310633,
+     "t": -0.07178636456903274,
+     "p": 0.9430972422499033,
      "ci": [
-      -9.906373634595623,
-      3.351479858659326
+      -7.955644786165999,
+      7.408385854923264
      ],
      "df": 44
     },
     {
      "term": "rain (per inch)",
-     "est": -8.324715095439096,
-     "se": 8.354542441760788,
-     "t": -0.9964298049199443,
-     "p": 0.32448984477911624,
+     "est": -0.6950188426782751,
+     "se": 9.681766820910902,
+     "t": -0.07178636456903274,
+     "p": 0.9430972422499033,
      "ci": [
-      -25.16218903187288,
-      8.512758840994689
+      -20.207337756861637,
+      18.81730007150509
      ]
     }
    ],
    "verdict": "No clear signal yet",
-   "reading": "Across 3043 counties at least half counted, each inch of rain today goes with -8.32% votes vs. expectation (p = 0.32, not significant; 95% CI -25.16 to +8.51). The literature's roughly \u22122% per inch is inside that interval."
+   "reading": "Across 3043 counties at least half counted, each inch of rain today goes with -0.70% votes vs. expectation (p = 0.94, not significant; 95% CI -20.21 to +18.82). The literature's roughly \u22122% per inch is inside that interval."
   },
   {
    "id": "H2",
@@ -50,95 +50,95 @@
    "claim": "Where most votes are cast before Election Day, a rainy Tuesday should matter less. Gomez, Hansford & Krause (2007) found the rain effect weaker in states with easy absentee voting; Johnson & Stein (2023, American Politics Research) test this directly with early-voting rules. The convenience-voting literature (Gronke et al. 2008; Thompson, Wu, Yoder & Hall 2020) is about turnout levels, not weather.",
    "design": "A border-pair comparison, not a regression discontinuity: counties within 100 km of a state line where the convenience-voting rules change (no-excuse or all-mail voting, or at least 10 days of in-person early voting, on one side; neither on the other). Votes vs. expectation regressed on which side of the line the county is on, distance to the line (separately on each side), rain, and side x rain, with a fixed effect for each state pair; errors clustered by pair, p-values on t with pairs minus one degrees of freedom. The side x rain term is the test: a negative value means rain costs more turnout on the restrictive side. The assumption is that only state rules change at the line; a state line changes every state policy at once, so read it as the effect of the rule bundle.",
    "n": 535,
-   "r2": 0.21373672168418623,
+   "r2": 0.21249096210381135,
    "pairs": 14,
    "table": [
     {
      "term": "restrictive side (at the line, dry)",
-     "est": 0.07166563426836348,
-     "se": 4.866918029553777,
-     "t": 0.014725054712896845,
-     "p": 0.9884751192780463,
+     "est": -0.08138670143638799,
+     "se": 4.965143106928438,
+     "t": -0.01639161242358145,
+     "p": 0.9871708714536727,
      "ci": [
-      -10.442671530351504,
-      10.58600279888823
+      -10.80792624449507,
+      10.645152841622293
      ],
      "df": 13
     },
     {
      "term": "distance (per 10 km)",
-     "est": -0.3128174934925507,
-     "se": 0.22308123795731843,
-     "t": -1.4022581923828183,
-     "p": 0.18426367011872147,
+     "est": -0.321779391361358,
+     "se": 0.2252147367376131,
+     "t": -1.4287670337321121,
+     "p": 0.17665654794096652,
      "ci": [
-      -0.7947552078203782,
-      0.16912022083527678
+      -0.808326249582735,
+      0.16476746686001892
      ],
      "df": 13
     },
     {
      "term": "restrictive x distance",
-     "est": 0.5763795738574997,
-     "se": 0.35180559380269266,
-     "t": 1.6383468142941398,
-     "p": 0.12531331635034615,
+     "est": 0.5920579855968939,
+     "se": 0.3615455246267206,
+     "t": 1.6375752022049421,
+     "p": 0.12547572575137678,
      "ci": [
-      -0.18365020416199063,
-      1.33640935187699
+      -0.1890136336909387,
+      1.3731296048847266
      ],
      "df": 13
     },
     {
      "term": "rain (per cm)",
-     "est": -7.814311290516116,
-     "se": 14.879743873700722,
-     "t": -0.525164368207141,
-     "p": 0.6083097250161973,
+     "est": 3.8269705573773676,
+     "se": 20.861909857737743,
+     "t": 0.18344296296333257,
+     "p": 0.8572807021211921,
      "ci": [
-      -39.96004357144801,
-      24.33142099041578
+      -41.242445613223836,
+      48.896386727978566
      ],
      "df": 13
     },
     {
      "term": "restrictive x rain (per cm)",
-     "est": -7.9442658558342565,
-     "se": 33.59045182378996,
-     "t": -0.23650369151056916,
-     "p": 0.8167275000482119,
+     "est": -3.0660533154522636,
+     "se": 29.38787217847954,
+     "t": -0.10433056523559761,
+     "p": 0.9184994798123025,
      "ci": [
-      -80.51202513236134,
-      64.62349342069282
+      -66.55469124996371,
+      60.42258461905919
      ],
      "df": 13
     }
    ],
    "verdict": "No clear signal yet",
    "clusters": 14,
-   "reading": "In 535 counties at least half counted within 100 km of a rules line (14 state pairs), each centimeter of rain goes with 7.94% more shortfall against expectation on the restrictive side than on the convenience-voting side of the same line (p = 0.82, not significant; 95% CI -80.51 to +64.62).",
+   "reading": "In 535 counties at least half counted within 100 km of a rules line (14 state pairs), each centimeter of rain goes with 3.07% more shortfall against expectation on the restrictive side than on the convenience-voting side of the same line (p = 0.92, not significant; 95% CI -66.55 to +60.42).",
    "early_days_table": [
     {
      "term": "rain (per cm)",
-     "est": 4.610721324806558,
-     "se": 4.935559281669424,
-     "t": 0.9341841646863998,
-     "p": 0.35530755455971597,
+     "est": -1.3805252168527922,
+     "se": 5.659867855120052,
+     "t": -0.24391474362849938,
+     "p": 0.8084306085954467,
      "ci": [
-      -5.336244813211922,
-      14.557687462825038
+      -12.787239367694843,
+      10.026188933989259
      ],
      "df": 44
     },
     {
      "term": "rain x early-voting days (per 10 days)",
-     "est": -6.345410057449782,
-     "se": 4.945079147315677,
-     "t": -1.2831766425607654,
-     "p": 0.20614789505013364,
+     "est": 0.7462874370853593,
+     "se": 1.7433988674204024,
+     "t": 0.4280646563626566,
+     "p": 0.6706921444530392,
      "ci": [
-      -16.311562224004774,
-      3.620742109105211
+      -2.767302109634631,
+      4.259876983805349
      ],
      "df": 44
     }
@@ -151,36 +151,33 @@
    "claim": "Gomez, Hansford & Krause (2007) found rain shifted the vote toward Republicans, on the premise that the voters it keeps home lean Democratic. That premise is contested after 2024, when lower-propensity voters leaned Republican, and the effect should shrink or reverse where Democrats vote by mail.",
    "design": "Counties at least half counted, in House races with both a Democrat and a Republican. The county's Democratic two-way share tonight minus Harris's 2024 two-way share (the swing), regressed on rain and rain x convenience-voting state, with state fixed effects; errors clustered by state. A negative rain coefficient means rain is moving the count toward Republicans where voting is Election-Day heavy. Which ballots a county counts first changes its partisan mix during the night, so this test means little until most counties are mostly counted.",
    "n": 3037,
-   "r2": 0.4363341747588553,
+   "r2": 0.4374617129957644,
    "table": [
     {
      "term": "rain (per cm)",
-     "est": 11.598170890560091,
-     "se": 0.14005842988645223,
-     "t": 82.80951671358109,
-     "p": 0.0,
-     "ci": [
-      11.315901672439516,
-      11.880440108680666
-     ],
+     "est": 13.09815255401979,
+     "se": 0.0,
+     "t": null,
+     "p": null,
+     "ci": null,
      "df": 44
     },
     {
      "term": "rain x convenience-voting state",
-     "est": -10.642334542635696,
-     "se": 0.5597633543517209,
-     "t": -19.012203031691687,
+     "est": -11.739606705601453,
+     "se": 0.573412030977909,
+     "t": -20.47324798117765,
      "p": 0.0,
      "ci": [
-      -11.770463456357685,
-      -9.514205628913707
+      -12.895242719629922,
+      -10.583970691572985
      ],
      "df": 44
     }
    ],
-   "verdict": "Opposite direction so far",
+   "verdict": "Not estimable yet",
    "clusters": 45,
-   "reading": "In states without convenience voting, each centimeter of rain goes with a +11.60-point move in the Democratic share against its 2024 baseline (p < 0.01; 95% CI +11.32 to +11.88); in convenience-voting states the rain term is +0.96 points per cm."
+   "reading": "In states without convenience voting, each centimeter of rain goes with a +13.10-point move in the Democratic share against its 2024 baseline (no standard error); in convenience-voting states the rain term is +1.36 points per cm."
   },
   {
    "id": "H4",
@@ -190,35 +187,35 @@
    "n": 3001,
    "counties": 1205,
    "clusters": 19,
-   "r2": 0.9442904047519309,
+   "r2": 0.9441921726432535,
    "table": [
     {
      "term": "eday x rain (per cm)",
-     "est": -0.20029440563150566,
-     "se": 0.24595642943154616,
-     "t": -0.8143491353099634,
-     "p": 0.42608804283135315,
+     "est": -0.009258553293134016,
+     "se": 0.39768571900683203,
+     "t": -0.02328108063889254,
+     "p": 0.9816822127466771,
      "ci": [
-      -0.7170296891631903,
-      0.31644087790017894
+      -0.8447652454436266,
+      0.8262481388573587
      ],
      "df": 18
     },
     {
      "term": "early in-person x rain (per cm)",
-     "est": -0.4654670031644745,
-     "se": 0.23027909261090404,
-     "t": -2.021316819894547,
-     "p": 0.05837399011620281,
+     "est": -0.23580869643827077,
+     "se": 0.14468999771475835,
+     "t": -1.6297511933281226,
+     "p": 0.12052842471820946,
      "ci": [
-      -0.9492654242373922,
-      0.01833141790844328
+      -0.5397911016396083,
+      0.0681737087630668
      ],
      "df": 18
     }
    ],
    "verdict": "No clear signal yet",
-   "reading": "Within the same county (1205 counties, 3001 county-type rows), each centimeter of rain goes with -20.0% Election-Day votes relative to the county's other ballots (p = 0.43, not significant; 95% CI -71.7% to +31.6%). The placebo, early in-person votes cast before today: -46.5% per cm (p < 0.10)."
+   "reading": "Within the same county (1205 counties, 3001 county-type rows), each centimeter of rain goes with -0.9% Election-Day votes relative to the county's other ballots (p = 0.98, not significant; 95% CI -84.5% to +82.6%). The placebo, early in-person votes cast before today: -23.6% per cm (p = 0.12, not significant)."
   },
   {
    "id": "H5",
@@ -227,55 +224,55 @@
    "design": "H1 with one more term: rain x county size, where size is the log of the county's 2024 presidential vote, centered at the average county. The rain term is then the effect at an average-sized county; a positive interaction means the rain penalty shrinks as counties get bigger (that is, it is larger in small counties). State fixed effects; standard errors clustered by state.",
    "n": 3041,
    "clusters": 45,
-   "r2": 0.039271638062238434,
+   "r2": 0.03908708202995015,
    "table": [
     {
      "term": "rain (per cm, average-sized county)",
-     "est": -4.7712781677570915,
-     "se": 4.936781996929923,
-     "t": -0.9664753620322398,
-     "p": 0.3390887843758472,
+     "est": -1.3324028499638219,
+     "se": 4.010405237102164,
+     "t": -0.332236462698864,
+     "p": 0.7412883171125093,
      "ci": [
-      -14.72070852646436,
-      5.178152190950176
+      -9.414843525196513,
+      6.750037825268869
      ],
      "df": 44
     },
     {
      "term": "rain x county size (per log unit)",
-     "est": 2.105595452918017,
-     "se": 3.530689271054027,
-     "t": 0.5963695163379323,
-     "p": 0.5539844237743308,
+     "est": 0.10780585541101077,
+     "se": 1.239316270252748,
+     "t": 0.08698817081536796,
+     "p": 0.9310755917209561,
      "ci": [
-      -5.010041219398588,
-      9.221232125234621
+      -2.3898719701362006,
+      2.6054836809582222
      ],
      "df": 44
     },
     {
      "term": "county size (log 2024 votes)",
-     "est": 1.5976062543164364,
-     "se": 1.1884171026539647,
-     "t": 1.3443144252541246,
-     "p": 0.18573698538214733,
+     "est": 1.7291471114618913,
+     "se": 1.008021162011218,
+     "t": 1.7153877087380511,
+     "p": 0.09330938951583145,
      "ci": [
-      -0.7974910392860399,
-      3.9927035479189126
+      -0.302386052808022,
+      3.7606802757318043
      ],
      "df": 44
     }
    ],
    "verdict": "No clear signal yet",
-   "reading": "Across 3041 counties, each centimeter of rain goes with -4.77% votes vs. expectation at an average-sized county; the rain term moves +2.11 per log unit of size (p = 0.55, not significant; 95% CI -5.01 to +9.22), so about -7.93% per cm in a county a quarter the average size and -1.61% in one four times it."
+   "reading": "Across 3041 counties, each centimeter of rain goes with -1.33% votes vs. expectation at an average-sized county; the rain term moves +0.11 per log unit of size (p = 0.93, not significant; 95% CI -2.39 to +2.61), so about -1.49% per cm in a county a quarter the average size and -1.17% in one four times it."
   }
  ],
  "data": {
   "counties_in_feed": 3045,
   "counties_with_votes": 3043,
   "counties_any_votes": 3045,
-  "counties_wet_1mm": 464,
-  "rain_asof": "2026-12-16T09:01:49.045130+00:00",
+  "counties_wet_1mm": 466,
+  "rain_asof": "2026-12-16T13:03:36.791104+00:00",
   "states_with_votes": 45,
   "rain_coverage": 3045,
   "rain_missing_states": [],
@@ -291,5 +288,5 @@
   "H4": "fig_h4.svg",
   "H5": "fig_h5.svg"
  },
- "seconds": 398.1
+ "seconds": 324.1
 }
